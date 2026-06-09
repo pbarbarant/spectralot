@@ -1,0 +1,19 @@
+[project]
+name = "spectralot"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Pierre-Louis Barbarant", email = "pierre-louis.barbarant@inria.fr" },
+]
+dependencies = [
+  "fmralign @ git+https://github.com/fmralign/fmralign.git",
+  "fugw",
+  "ibc_public @ git+https://github.com/individual-brain-charting/public_analysis_code.git",
+  "neuromaps",
+  "statannotations",
+  "submitit",
+]
+
+[tool.ruff]
+line-length = 80

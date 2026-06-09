@@ -1,0 +1,21 @@
+# Cache directories
+.pytest_cache
+__pycache__
+__cache__
+memory_cache
+*.egg-info
+*.pkl
+.coverage
+joblib/
+benchopt_run/
+logs/
+
+# IDE specific folders
+.vscode
+.zed
+
+# Config files
+benchopt.ini
+
+.DS_Store
+coverage.xml

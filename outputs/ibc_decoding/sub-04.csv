@@ -1,0 +1,10 @@
+target,method,score,fold
+sub-04,identity,0.3625,0
+sub-04,identity,0.3333333333333333,1
+sub-04,identity,0.3416666666666667,2
+sub-04,spectral,0.4125,0
+sub-04,spectral,0.4166666666666667,1
+sub-04,spectral,0.4166666666666667,2
+sub-04,fugw,0.42083333333333334,0
+sub-04,fugw,0.45,1
+sub-04,fugw,0.45416666666666666,2
